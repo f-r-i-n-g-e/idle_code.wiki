@@ -1,1 +1,1 @@
-![](../master/tech_tree.png)
+![tech tree](../master/tech_tree.png)
