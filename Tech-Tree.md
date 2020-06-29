@@ -1,1 +1,1 @@
-![tech tree](../master/tech_tree.png)
+![tech tree](../../blob/master/tech_tree.png)
