@@ -1,1 +1,1 @@
-![tech tree](../../blob/master/tech_tree.png)
+![tech tree](https://github.com/f-r-i-n-g-e/idle_code/blob/master/tech_tree.png)
